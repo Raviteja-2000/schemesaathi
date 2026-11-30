@@ -1,0 +1,6 @@
+{
+  "name": "SchemeSaathi",
+  "description": "Multilingual Indian government welfare scheme discovery assistant in Telugu, Hindi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
